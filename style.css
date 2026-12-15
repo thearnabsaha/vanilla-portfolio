@@ -17,6 +17,7 @@ a:hover,a:focus{color:#069;text-decoration:underline}
 img{max-width:100%;height:auto}
 strong{color:#222;font-weight:700}
 small{font-size:11px}
+a strong{color:inherit}
 header{width:270px;float:left;position:fixed;-webkit-font-smoothing:subpixel-antialiased}
 section{width:500px;float:right;padding-bottom:50px}
 footer{width:270px;float:left;position:fixed;bottom:50px;-webkit-font-smoothing:subpixel-antialiased}
